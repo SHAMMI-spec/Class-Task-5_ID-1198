@@ -1,0 +1,50 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#c7d3db;
+}
+
+/* Navbar */
+.navbar{
+    width:90%;
+    margin:40px auto;
+    background:#1e1f26;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:5px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo{
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Menu */
+.menu{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#d3d3d3;
+    font-size:15px;
+}
+
+/* Contact Button */
+.btn{
+    background:#16b6c7;
+    padding:8px 18px;
+    border-radius:20px;
+    color:white;
+}
+
+.btn:hover{
+    background:#0fa2b1;
+}
